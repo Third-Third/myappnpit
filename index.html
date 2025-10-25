@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="shortcut icon" href="Photos/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="StyleCSS/style.css">
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="calculator">
+            <div class="display-screen">
+                <input type="text" placeholder="IT Year2 Semester1 " id="displays">
+            </div>
+            <div class="buttons ">
+                <table>
+                    <tr>
+                        <td><button onclick="clear()" 
+                        class="btn-clear" id="clear">C</button></td>
+                        <td><button onclick="number('/')" class="btn-operator">/</button></td>
+                        <td><button onclick="number('*')" class="btn-operator">*</button></td>
+                        <td><button onclick="backspace()" class="btn-operator">DEL</button></td>
+                    </tr>
+    
+                    <tr>
+                        <td><button onclick="number('7')" 
+                        class="btn-number" >7</button></td>
+                        <td><button onclick="number('8')" 
+                        class="btn-number" >8</button></td>
+                        <td><button onclick="number('9')" 
+                        class="btn-number" >9</button></td>
+                        <td><button onclick="number('-')" class="btn-operator">-</button></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><button onclick="number('4')" 
+                        class="btn-number" >4</button></td>
+                        <td><button onclick="number('5')" 
+                        class="btn-number" >5</button></td>
+                        <td><button onclick="number('6')" 
+                        class="btn-number" >6</button></td>
+                        <td><button onclick="number('+')" class="btn-operator">+</button></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><button onclick="number('1')" class="btn-number">1</button></td>
+                        <td><button onclick="number('2')" class="btn-number">2</button></td>
+                        <td><button onclick="number('3')" class="btn-number">3</button></td>
+                        <td rowspan="2"><button onclick="Calculate()" class="btn-equal" id="equal">=</button></td>
+                    </tr>
+
+                    <tr>
+                        <td><button class="btn-operator">(</button></td>
+                        <td><button class="btn-number">0</button></td>
+                        <td><button class="btn-operator">)</button></td>
+                    </tr>
+    
+    
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="JavaScript/java.js"></script>
+</body>
+</html>
